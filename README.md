@@ -1,5 +1,5 @@
 # 💫 About Me:
-I’m a software engineer with over 8 years of experience in software design, development, and leading development teams.<br>I excel at developing innovative mobile solutions with cutting-edge technologies as part of a team or independently.
+I’m a software engineer with over 10 years of experience in software design, development, and leading development teams.<br>I excel at developing innovative mobile solutions with cutting-edge technologies as part of a team or independently.
 
 
 ## 🌐 Socials:
